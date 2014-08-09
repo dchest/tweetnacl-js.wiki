@@ -1,1 +1,1 @@
-* [[Using with Webpack|webpack]]
+* [[Using with Webpack]]
