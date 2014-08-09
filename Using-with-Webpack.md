@@ -7,12 +7,18 @@ module.exports = {
   ...
   module: {
     loaders: [
-      { test: /\/tweetnacl\//,   loader: 'exports?window.nacl!imports?this=>window,module=>{},require=>false' },
-      { test: /\/tweetnacl-auth\//,   loader: 'exports?window.nacl.auth!imports?this=>window,module=>{},require=>false' }
+      {
+         test: /\/tweetnacl\//,
+         loader: 'exports?window.nacl!imports?this=>window,module=>{},require=>false'
+      },
+      {
+         test: /\/tweetnacl-auth\//,
+         loader: 'exports?window.nacl.auth!imports?this=>window,module=>{},require=>false'
+      }
     ],
     noParse: [
       /\/tweetnacl\//,
-      /\/tweetnacl-auth\//,
+      /\/tweetnacl-auth\//
     ]
 }
 ```
