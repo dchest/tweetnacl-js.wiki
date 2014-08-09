@@ -4,7 +4,7 @@ To avoid this, tell Webpack to not parse TweetNaCl.js and tweak exported/importe
 
 ```javascript
 module.exports = {
-  ...
+  // ...
   module: {
     loaders: [
       {
