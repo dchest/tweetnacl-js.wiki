@@ -24,3 +24,10 @@ module.exports = {
 ```
 
 (Make sure to have `imports-loader` and `exports-loader` packages installed.)
+
+Use it as you would normally use packages:
+
+```javascript
+var nacl = require('tweetnacl')  // or 'tweetnacl/nacl-fast' for fast version
+var naclAuth = require('tweetnacl-auth')
+```
