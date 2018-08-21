@@ -49,7 +49,7 @@ export const decrypt = (messageWithNonce, key) => {
 
 const key = generateKey();
 const obj = { "hello": "world" };
-const encrypted = encrypt(obj);
+const encrypted = encrypt(obj, key);
 const decrypted = decrypt(encrypted, key);
 console.log(decrypted, obj); // should be shallow equal
 ```
