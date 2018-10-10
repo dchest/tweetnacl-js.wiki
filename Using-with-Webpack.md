@@ -9,11 +9,11 @@ module.exports = {
     loaders: [
       {
          test: /[\\\/]tweetnacl[\\\/]/,
-         loader: 'exports?window.nacl!imports?this=>window,module=>{},require=>false'
+         loader: 'exports-loader?window.nacl!imports-loader?this=>window,module=>{},require=>false'
       },
       {
          test: /[\\\/]tweetnacl-auth[\\\/]/,
-         loader: 'exports?window.nacl.auth!imports?this=>window,module=>{},require=>false'
+         loader: 'exports-loader?window.nacl.auth!imports-loader?this=>window,module=>{},require=>false'
       }
     ],
     noParse: [
