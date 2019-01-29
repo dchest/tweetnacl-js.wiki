@@ -1,0 +1,5 @@
+* [MEGA](https://github.com/meganz/webclient)
+* [Peerio](https://www.peerio.com/)
+* [Stellar](https://www.stellar.org/)
+* [miniLock](http://minilock.io/)
+* [Bozon.cc](https://bozon.cc/)
