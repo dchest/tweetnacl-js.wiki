@@ -5,3 +5,4 @@ Feel free to add a link to your project here if it uses TweetNaCl.js (add to the
 * [Stellar](https://www.stellar.org/)
 * [miniLock](http://minilock.io/)
 * [Bozon.cc](https://bozon.cc/)
+* [CryptPad.fr](https://github.com/xwiki-labs/cryptpad)
