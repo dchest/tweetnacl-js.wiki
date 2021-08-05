@@ -2,3 +2,4 @@
 * [[Examples]]
 * [[Using with Webpack]]
 * [[Who uses TweetNaCl.js]]
+* [[Performance in Jest]]
