@@ -1,0 +1,1 @@
+When using tweetnacl-js in tests with [Jest](jestjs.io), the [extraGlobals](https://jestjs.io/docs/configuration#extraglobals-arraystring) configuration variable should include `Math`. This avoids a significant performance penalty from the test VM environment.
