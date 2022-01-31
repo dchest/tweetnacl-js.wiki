@@ -8,3 +8,6 @@ Feel free to add a link to your project here if it uses TweetNaCl.js (add to the
 * [CryptPad.fr](https://github.com/xwiki-labs/cryptpad)
 * [TogaTech](https://togatech.org/)
 * [Solana](https://solana.com/)
+
+
+Please note that the mentioned projects are not verified or endorsed by the TweetNaCl.js authors.
