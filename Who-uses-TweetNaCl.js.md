@@ -1,4 +1,4 @@
-Feel free to add a link to your project here if it uses TweetNaCl.js (add to the bottom please):
+Please note that the mentioned projects are not verified or endorsed by the TweetNaCl.js authors.
 
 * [MEGA](https://github.com/meganz/webclient)
 * [Stellar](https://www.stellar.org/)
@@ -10,4 +10,4 @@ Feel free to add a link to your project here if it uses TweetNaCl.js (add to the
 * [Solana](https://solana.com/)
 
 
-Please note that the mentioned projects are not verified or endorsed by the TweetNaCl.js authors.
+Feel free to add a link to your project here if it uses TweetNaCl.js (add to the bottom of the list please).
