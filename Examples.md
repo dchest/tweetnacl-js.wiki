@@ -63,11 +63,13 @@ Lightly uses typescript.
 ```tsx
 import { box, randomBytes } from 'tweetnacl';
 import {
-  decodeUTF8,
-  encodeUTF8,
-  encodeBase64,
-  decodeBase64
-} from 'tweetnacl-util';
+  decode as decodeUTF8,
+  encode as encodeUTF8,
+} from "@stablelib/utf8";
+import {
+  decode as decodeBase64,
+  encode as encodeBase64,
+} from "@stablelib/base64";
 
 const newNonce = () => randomBytes(box.nonceLength);
 export const generateKeyPair = () => box.keyPair();
@@ -78,7 +80,7 @@ export const encrypt = (
   key?: Uint8Array
 ) => {
   const nonce = newNonce();
-  const messageUint8 = decodeUTF8(JSON.stringify(json));
+  const messageUint8 = encodeUTF8(JSON.stringify(json));
   const encrypted = key
     ? box(messageUint8, nonce, key, secretOrSharedKey)
     : box.after(messageUint8, nonce, secretOrSharedKey);
@@ -111,7 +113,7 @@ export const decrypt = (
     throw new Error('Could not decrypt message');
   }
 
-  const base64DecryptedMessage = encodeUTF8(decrypted);
+  const base64DecryptedMessage = decodeUTF8(decrypted);
   return JSON.parse(base64DecryptedMessage);
 };
 
